@@ -1,0 +1,131 @@
+body {
+    background-color: rgb(27, 27, 27);
+   align-content: center;
+   display: flex;
+   justify-content: center;
+}
+.r {
+    font-size: 300px;
+    border: solid  35px  black;
+    border-radius: 12px;
+     height: 800px;
+    width: 800px; 
+ 
+    font-family: Arial;
+    background-color: white;
+    
+}
+
+.r_cube_2 {
+    background: white;
+    border-radius: 12px;
+    height:860px ; 
+     width: 860px;
+    padding: 30px;
+}  
+
+#r_2 {
+    color: black;
+    text-decoration: none;
+}
+
+#r_2:hover {
+    font-size: 350px;
+    color: red;
+    transition: 0.5s;
+}
+@media (max-width: 1000px){
+    .r {
+        
+            font-size: 150px;
+            border-width: 13px;
+            border-radius: 12px;
+             height: 400px;
+            width: 400px; 
+    }
+    .r_cube_2 {
+        height:430px ; 
+        width: 430px;
+       padding: 30px;
+    }
+    #r_2:hover {
+        font-size: 175px;
+        
+}
+}
+@media (max-width: 500px) {
+        .r {
+            
+                font-size: 130px;
+                border-width: 13px;
+                border-radius: 12px;
+                 height: 300px;
+                width: 300px; 
+        }
+        .r_cube_2 {
+            height:320px ; 
+            width: 320px;
+           padding: 30px;
+        }
+        #r_2:hover {
+            font-size: 140px;
+            
+    }
+}
+@media (max-width: 400px) {
+    .r {
+        
+            font-size: 100px;
+            border-width: 13px;
+            border-radius: 12px;
+             height: 250px;
+            width: 250px; 
+    }
+    .r_cube_2 {
+        height:270px ; 
+        width: 270px;
+       padding: 30px;
+    }
+    #r_2:hover {
+        font-size: 110px;
+        
+}
+}
+@media (max-width: 350px) {
+    .r {
+        
+            font-size: 80px;
+            border-width: 13px;
+            border-radius: 12px;
+             height: 220px;
+            width: 220px; 
+    }
+    .r_cube_2 {
+        height:235px ; 
+        width: 235px;
+       padding: 30px;
+    }
+    #r_2:hover {
+        font-size: 90px;
+        
+}
+}
+@media (max-width: 320px) {
+    .r {
+        
+            font-size: 60px;
+            border-width: 13px;
+            border-radius: 12px;
+             height: 150px;
+            width: 150px; 
+    }
+    .r_cube_2 {
+        height:175px ; 
+        width: 175px;
+       padding: 30px;
+    }
+    #r_2:hover {
+        font-size: 70px;
+        
+}
+}
